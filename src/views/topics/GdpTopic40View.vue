@@ -2,7 +2,7 @@
   <TopicMeta :topic="topic" />
   <ATypographyParagraph> </ATypographyParagraph>
   <div id="topic27">
-    <ATypographyTitle :level="4">Animated Brahmagupta's Theorem</ATypographyTitle>
+    <ATypographyTitle :level="4">Animated Steiner-Lehmus's Theorem</ATypographyTitle>
     <svg id="napolean-canvas" width="500" height="500"
       style="border: 2px solid black; background-color: floralwhite; user-select: none">
       <polygon id="tri_n" stroke="black" stroke-width="2.5px" fill="transparent"></polygon>
